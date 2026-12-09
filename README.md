@@ -5,7 +5,8 @@ An independent guide to New Year's Eve on the Gold Coast (Queensland): a live co
 ## How it works
 
 - `data/events.json`: every listing (name, venue, suburb, area, categories, price, inclusions, booking URL, `featured`).
-- `src/style.css`, `src/main.js`: the design, the countdown, the fireworks animation, the directory filters and the listing form.
+- `src/style.css`, `src/main.js`: the design (shared with NYE in Sydney), the countdown, the fireworks animation, the hour-by-hour night story, the directory filters, the Leaflet fireworks map and the listing form. CSS and JS URLs carry a content hash, so they refresh on every change.
+- `src/img/`: Wikimedia Commons photos of the Surfers Paradise NYE fireworks (CC BY-SA 4.0, credited in the footer), as WebP at 960 and 1920 wide. `src/og.jpg` / `src/og.png` is the social share image.
 - `build.py`: generates the full static site into `docs/`.
 
 ```bash
@@ -15,9 +16,10 @@ cd docs && python3 -m http.server    # preview at http://localhost:8000
 
 `build.py` generates:
 
-- Home page: countdown, filterable directory, timeline, fireworks locations and FAQ
+- Home page: photo hero with countdown, area marquee, featured rail, "pick your night" tiles, filterable directory, hour-by-hour night story, free fireworks spots and FAQ
 - Category landing pages: `/new-years-eve-dinner-gold-coast/`, `/new-years-eve-cruises-gold-coast/`, `/new-years-eve-parties-gold-coast/` and `/family-new-years-eve-gold-coast/`
-- Fireworks locations page (`/gold-coast-fireworks-locations/`)
+- Fireworks locations page with a Leaflet map (`/gold-coast-fireworks-locations/`)
+- About page (`/about/`)
 - Planning guide: times, transport, road closures and accessibility
 - List-your-event page with the $450 + GST and $1,950 + GST Top 6 offers and a short intake form (email or WhatsApp)
 - One SEO page per event, with `Event` schema
@@ -44,7 +46,7 @@ Most Gold Coast venues had not published NYE 2026 packages at launch (October 20
 
 ## Adding a paid listing
 
-Add an entry to `data/events.json`. Set `"featured": true` if you want it pinned to the top with a badge. Then run `python3 build.py` and deploy.
+Add an entry to `data/events.json`. Set `"featured": true` to put it in the Featured rail and pin it to the top with a badge, or `"priority": true` for a Priority spotlight on the home page. Then run `python3 build.py` and deploy.
 
 ## Deploying (Vercel)
 
@@ -56,4 +58,4 @@ Add an entry to `data/events.json`. Set `"featured": true` if you want it pinned
 
 After launch, submit `https://nyeingoldcoast.com/sitemap.xml` in Google Search Console.
 
-To regenerate `og.png`, open `docs/og.html` at 1200×630 and screenshot it.
+To regenerate the share image, serve `docs/`, open `/og.html` at 1200×630, screenshot it to `src/og.jpg` (and `src/og.png`), then rebuild.
