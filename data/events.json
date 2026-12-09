@@ -22,7 +22,7 @@
     ],
     "fireworks": "Midnight",
     "age": "18+",
-    "url": "https://seaworldcruises.com.au/specials/new-years-cruise/",
+    "url": "https://seaworldcruises.com.au/event-cruises/new-years-cruise",
     "featured": true,
     "blurb": "A four-hour adults-only cruise past the Surfers Paradise skyline and through the canals, finishing on the Broadwater for the midnight fireworks."
   },
@@ -57,7 +57,7 @@
   },
   {
     "slug": "yot-club-nye-white-party",
-    "name": "YOT Club NYE White Party Cruise",
+    "name": "YOT Club NYE White & Shimmer Cruise",
     "venue": "YOT Club, Seaworld Drive",
     "suburb": "Main Beach",
     "area": "On the Broadwater",
@@ -67,18 +67,19 @@
       "broadwater"
     ],
     "price_from": 300,
-    "price_text": "Ocean Deck $299.95, Upper Deck $399.95; VIP booths for 10 from $2,500 (2025 prices, TBC)",
-    "time": "Board 7:30pm, 8:00pm – 12:30am",
+    "price_text": "Ocean Deck GA $299.95; Upper Deck GA $399.95; VIP booths for 10 from $2,500 (Ocean Deck) / $3,490 (Upper Deck) (2026 prices)",
+    "time": "Boarding 7:30pm – 8:30pm, cruise 8:30pm – 12:30am",
     "includes": [
-      "Free-flowing beverage package",
-      "Roaming canapés",
-      "Live entertainment",
-      "White Party dress code",
+      "4-hour superyacht cruise",
+      "Premium roaming canapés",
+      "House beer, wine and sparkling package (spirits on Upper Deck)",
+      "Live entertainment and red carpet arrival",
+      "White & Shimmer dress code",
       "Midnight fireworks from the water"
     ],
     "fireworks": "Midnight",
     "age": "18+",
-    "url": "https://yotclub.com.au/",
+    "url": "https://yotclub.com.au/nye-white-party-2026-gold-coast/",
     "featured": false,
     "blurb": "A dress-in-white party boat on the Gold Coast waterways. The 2025 cruise sold out, and a 2026 White Party is already flagged on the YOT Club site."
   },
@@ -120,13 +121,15 @@
       "rooftop"
     ],
     "price_from": 179,
-    "price_text": "NYE Climb from $179 (2026). 2025 Fiesta Pass was $229; full 2026 tickets TBA",
-    "time": "Evening, times TBA",
+    "price_text": "NYE Climb from $179; A-List Access party $229; Skyline VIP Booth (4 guests) $1,700 (2026 prices)",
+    "time": "Party 7:30pm – 1:00am; NYE Climb timed for the 8pm fireworks",
     "includes": [
-      "NYE Climb timed for the 8pm fireworks, 270m up",
-      "Level 77 sky-high dance floor",
-      "360-degree views of the coast",
-      "2025 packages included a taco station and drinks package"
+      "Black and gold party on Level 77",
+      "3.5 hours of premium canapés",
+      "5-hour premium beverage package (beer, wine, sparkling)",
+      "Live entertainment and 360-degree fireworks views",
+      "NYE Climb option 270m up for the 8pm fireworks",
+      "Capacity limited to 250 guests"
     ],
     "fireworks": "8pm & midnight, from above",
     "age": "Check with venue",
@@ -136,7 +139,7 @@
   },
   {
     "slug": "the-exhibitionist-bar-hota-nye",
-    "name": "New Year's Eve at The Exhibitionist Bar",
+    "name": "80s & 90s NYE Rooftop Party at The Exhibitionist Bar",
     "venue": "The Exhibitionist Bar, HOTA, Home of the Arts",
     "suburb": "Surfers Paradise",
     "area": "Surfers Paradise",
@@ -144,25 +147,25 @@
       "party",
       "rooftop"
     ],
-    "price_from": 210,
-    "price_text": "$210pp cocktail event; VIP booth $2,100 for up to 6 (latest published price, TBC)",
+    "price_from": 200,
+    "price_text": "$200pp (2026 price)",
     "time": "8:00pm – 1:00am",
     "includes": [
-      "Full food and beverage package",
-      "Spritz and caviar bump on arrival",
-      "DJ",
-      "VIP booth option with grazing table and champagne upgrade",
-      "Rooftop skyline views"
+      "Caviar bump and cocktail on arrival",
+      "4-hour beverage package including retro cocktails",
+      "Canapés and pizza party",
+      "Late-night doughnut burger",
+      "DJ playing 80s and 90s hits"
     ],
     "fireworks": "Skyline views (check fireworks sightline)",
     "age": "18+",
-    "url": "https://hota.com.au/whats-on/live/event/new-years-eve-the-exhibitionist-bar",
+    "url": "https://hota.com.au/events/the-exhibitionist-bar-new-years-eve-2026",
     "featured": false,
-    "blurb": "HOTA's rooftop bar looks back over the Surfers Paradise skyline, with an all-inclusive cocktail party and VIP booths for small groups."
+    "blurb": "An 80s and 90s rooftop party at HOTA with a caviar bump on arrival, a four-hour drinks package and skyline views across the city's fireworks."
   },
   {
     "slug": "qt-stingray-mad-hatter-nye",
-    "name": "Stingray Mad Hatter NYE Party at QT",
+    "name": "House of Indulgence NYE at Stingray, QT",
     "venue": "Stingray Lounge, QT Gold Coast, 7 Staghorn Ave",
     "suburb": "Surfers Paradise",
     "area": "Surfers Paradise",
@@ -170,18 +173,18 @@
       "party",
       "budget"
     ],
-    "price_from": 169,
-    "price_text": "From $169pp first release, $189pp later; $90 entry & canapés (2025 prices, TBC)",
+    "price_from": 40,
+    "price_text": "The Temptation from $40 (entry); The Feast $89 (food, drinks extra); The Indulgence $179 (food + drinks package 7pm – 12:30am) (2026 prices)",
     "time": "7:00pm – 2:00am",
     "includes": [
-      "5.5-hour drinks package",
-      "Tea party themed canapés",
-      "Roaming costumed performers",
-      "Resident DJ"
+      "Roving bites and food stations 7:30pm – 9:30pm (Feast and Indulgence)",
+      "Drinks package 7pm – 12:30am (Indulgence)",
+      "Roaming entertainment",
+      "Resident DJ and midnight countdown"
     ],
     "fireworks": "Short walk to the beach for 8pm & midnight",
     "age": "18+",
-    "url": "https://www.qthotels.com/gold-coast/",
+    "url": "https://www.qthotels.com/gold-coast/offers/eat-drink/house-of-indulgence-your-last-temptation-of-the-year/",
     "featured": false,
     "blurb": "QT's Mad Hatter party is one of the most popular NYE nights in Surfers, with a very long drinks package for the price."
   },
@@ -221,19 +224,19 @@
       "rooftop",
       "budget"
     ],
-    "price_from": 30,
-    "price_text": "Laneway from $30; Rooftop $189; Penthouse $229; all areas $299 (+ booking fee, 2025 prices, TBC)",
-    "time": "From 7:00pm",
+    "price_from": 25,
+    "price_text": "Goldie's entry from $25; Rooftop & Pool Deck from $189 (private booth $259); Penthouse VIP from $229; Access All Areas from $299; Stay & Play from $998 per suite (2026)",
+    "time": "Doors 7:00pm; packages 8:00pm – 12:30am",
     "includes": [
-      "Choice of Island Rooftop, Island Penthouse or Laneway Lights party",
-      "4.5-hour food and drinks package (Rooftop and Penthouse)",
-      "Gourmet canapés",
-      "Live entertainment",
-      "Access-all-areas ticket option"
+      "Rooftop & Pool Deck party with live band J-Funk and DJs",
+      "Penthouse VIP party with 360-degree live piano show",
+      "4.5-hour food and drinks package (Rooftop, Penthouse, All Areas)",
+      "NYE at Goldie's entry-only option with DJs and live musos",
+      "Stay & Play suite package with Golden Ticket"
     ],
     "fireworks": "Rooftop views towards the 8pm & midnight fireworks",
     "age": "18+",
-    "url": "https://www.theislandgoldcoast.com.au/",
+    "url": "https://theislandgoldcoast.com.au/new-years-eve/",
     "featured": false,
     "blurb": "Three parties in one building, from a cheap laneway ticket to a full Penthouse package, a block back from the beach."
   },
@@ -248,7 +251,7 @@
       "budget"
     ],
     "price_from": 109,
-    "price_text": "From $109 (second release), $179 final release (2025 prices, TBC)",
+    "price_text": "Early bird $59 and first release $75 sold out; second release $109 on sale; final release $179 (2026)",
     "time": "From 7:00pm",
     "includes": [
       "White Party theme",
@@ -259,7 +262,7 @@
     ],
     "fireworks": "8pm & midnight nearby",
     "age": "18+",
-    "url": "https://www.calibeach.com.au/",
+    "url": "https://www.calibeach.com.au/event/new-years-eve-2026/",
     "featured": false,
     "blurb": "A poolside White Party in the middle of Surfers Paradise, with DJs and cabanas, a short walk from the midnight fireworks on the beach."
   },
@@ -326,18 +329,18 @@
       "beachfront",
       "budget"
     ],
-    "price_from": 180,
-    "price_text": "GA $180; VIP $299 (2025 prices, TBC)",
-    "time": "6:00pm – 2:00am",
+    "price_from": 150,
+    "price_text": "GA from $150pp; Bundle Access from $220pp (2026)",
+    "time": "Doors open through the day into the midnight countdown",
     "includes": [
-      "International headline DJ (A-Trak in 2025)",
-      "Supporting DJs all night",
-      "VIP: 2-hour beverage package and canapés",
-      "Beachfront deck"
+      "Nimino headlining the decks",
+      "Stacked DJ line-up through the day",
+      "Bundle option with premium access and perks",
+      "Beachfront deck with ocean views"
     ],
-    "fireworks": "No council display at Burleigh in 2025",
+    "fireworks": "No council display at Burleigh (nearest: Kurrawa & Coolangatta)",
     "age": "18+",
-    "url": "https://burleighpavilion.com/",
+    "url": "https://www.thepavburleigh.com/events/burleigh-pavilion-nye-2026",
     "featured": false,
     "blurb": "The southern coast's big beachfront party, with an international DJ headliner every year. Burleigh had no council fireworks in 2025, so come for the music."
   },
@@ -362,7 +365,7 @@
     ],
     "fireworks": "No council display at Burleigh in 2025",
     "age": "18+",
-    "url": "https://mondrianhotels.com/gold-coast/events/new-years-eve-at-mondrian-gold-coast/",
+    "url": "https://mondrianhotels.com/gold-coast/events/festive-at-mondrian/",
     "featured": false,
     "blurb": "An oceanfront poolside party at the Mondrian, with hibachi food stations and DJs through to the countdown."
   },
@@ -406,13 +409,14 @@
     "time": "4:00pm – 8:00pm",
     "includes": [
       "DJ",
-      "Bubble fun",
-      "Train rides",
-      "Coastal fireworks to finish"
+      "New Year Express train",
+      "Bubble Zone and inflatables",
+      "Arts, crafts and face painting",
+      "Food trucks"
     ],
-    "fireworks": "Early evening fireworks (check time)",
+    "fireworks": "No display at Miami; views of Kurrawa and Surfers Paradise fireworks along the coast",
     "age": "All ages",
-    "url": "https://miamitwilightnye.com.au/",
+    "url": "https://www.whatsongoldcoast.au/All-events/Miami-Twilight-NYE-at-Thorn-Park",
     "featured": false,
     "blurb": "A free early-evening family party in Miami's Thorn Park, wrapping up with fireworks in time for bed."
   },
@@ -427,19 +431,19 @@
       "beachfront",
       "budget"
     ],
-    "price_from": 50,
-    "price_text": "GA from $50; cocktail party $149 (2025 prices, TBC)",
-    "time": "Cocktail party from 6:00pm; GA from 8:00pm",
+    "price_from": 69,
+    "price_text": "GA early bird from $69 (on sale 4 Dec); Cocktail & Canapé Party from $169 (2026)",
+    "time": "Cocktail & Canapé Party 6:00pm – 8:00pm; GA 8:00pm – 2:00am",
     "includes": [
-      "White Party theme",
-      "DJ sets",
-      "Cocktail party: 2-hour food and drinks package and live sax",
-      "Optional cabanas",
+      "White Party dress code",
+      "Cocktail party: 2-hour food and drinks package, live DJ and sax",
+      "DJs Fletcher Kirkman and The David",
+      "Private cabana packages",
       "Oceanfront at Kirra"
     ],
-    "fireworks": "9pm & midnight (Coolangatta, nearby)",
+    "fireworks": "8pm & midnight (Coolangatta, nearby)",
     "age": "18+",
-    "url": "https://kirrabeachhouse.com.au/",
+    "url": "https://kirrabeachhouse.com/events/new-years-eve-white-party/",
     "featured": false,
     "blurb": "A beachfront White Party at Kirra, close to the Coolangatta fireworks, with a cheap GA ticket or an earlier cocktail party."
   },
@@ -453,19 +457,19 @@
       "party",
       "broadwater"
     ],
-    "price_from": 325,
-    "price_text": "$325pp (2025 price, TBC)",
+    "price_from": 289,
+    "price_text": "First release $289pp (first 30 tickets); second release $325pp; private cabanas from $4,700 (2026)",
     "time": "From 8:00pm",
     "includes": [
-      "Cocktail on arrival",
-      "Roaming canapés and live BBQ",
-      "3-hour deluxe drinks package",
-      "Live entertainment",
-      "Midnight fireworks over the marina"
+      "Canapés and live BBQ station",
+      "3-hour beverage package (wine, spritz, sparkling)",
+      "Headline performance by Yolanda Be Cool",
+      "New Year's Eve fireworks",
+      "Poolside cabana option"
     ],
     "fireworks": "Midnight (private display over the marina)",
     "age": "18+",
-    "url": "https://gennarigroup.com.au/events/la-luna-beach-club-new-years-eve-gold-coast",
+    "url": "https://gennarigroup.com.au/events/new-years-eve-at-la-luna-beach-club",
     "featured": false,
     "blurb": "A poolside party on the Broadwater with its own midnight fireworks display over the Marina Mirage."
   },
@@ -480,25 +484,25 @@
       "fine-dining",
       "broadwater"
     ],
-    "price_from": 440,
-    "price_text": "$440pp (2025 price, TBC)",
+    "price_from": 389,
+    "price_text": "Standard package $389pp; Champagne package $440pp (2026)",
     "time": "From 7:30pm",
     "includes": [
-      "Cocktail on arrival",
-      "Chef-curated 4-course menu",
-      "3-hour drinks package",
-      "Live entertainment",
-      "Waterfront seating with fireworks views"
+      "Kristal caviar blini on arrival",
+      "4-course dinner",
+      "3-hour beverage package (champagne upgrade available)",
+      "Live performance by Yolanda Be Cool and dancers",
+      "Fireworks over the marina"
     ],
     "fireworks": "Midnight (marina fireworks)",
     "age": "18+",
-    "url": "https://gennarigroup.com.au/events/mare-new-years-eve-gold-coast",
+    "url": "https://gennarigroup.com.au/events/new-years-eve-at-mare",
     "featured": false,
     "blurb": "Waterfront fine dining at Main Beach, with lobster ravioli and Moreton Bay bugs on the 2025 menu and the marina fireworks at midnight."
   },
   {
     "slug": "sueno-rooftop-fin-de-ano",
-    "name": "Fin de Año Rooftop Party at Sueño",
+    "name": "Noche de Sueño Rooftop Party",
     "venue": "Sueño Rooftop, 2217 Gold Coast Hwy",
     "suburb": "Mermaid Beach",
     "area": "Broadbeach & Mermaid Beach",
@@ -506,24 +510,24 @@
       "party",
       "rooftop"
     ],
-    "price_from": 270,
-    "price_text": "$270pp (2025 price, TBC)",
-    "time": "From 8:30pm",
+    "price_from": 290,
+    "price_text": "$290pp (2026)",
+    "time": "8:30pm – 12:30am",
     "includes": [
-      "Substantial roaming canapés",
-      "Premium beverage package",
-      "DJs",
-      "Roam between Norté and Sueño from 10pm"
+      "Roaming canapés all night",
+      "4-hour beverage package",
+      "DJ and dance floor on the rooftop",
+      "Standing canapé-style event"
     ],
     "fireworks": "Rooftop (check sightline)",
     "age": "18+",
-    "url": "https://www.norte.restaurant/sueno-home",
+    "url": "https://www.friendsof.com.au/happenings/new-years-eve-sueno",
     "featured": false,
     "blurb": "A Latin-inspired rooftop party above Norté in Mermaid Beach, with both venues opening up to each other late in the night."
   },
   {
     "slug": "norte-candlelit-nye-dinner",
-    "name": "Candlelit NYE Dinner at Norté",
+    "name": "Nochevieja at Norté",
     "venue": "Norté, 2217 Gold Coast Hwy",
     "suburb": "Mermaid Beach",
     "area": "Broadbeach & Mermaid Beach",
@@ -531,20 +535,20 @@
       "dining",
       "fine-dining"
     ],
-    "price_from": 330,
-    "price_text": "$330pp (2025 price, TBC)",
+    "price_from": 170,
+    "price_text": "$170pp set menu; drinks on consumption (2026)",
     "time": "From 8:30pm",
     "includes": [
-      "9-course set menu",
-      "4-hour premium beverage package with paired wines",
-      "Candlelit dining room",
-      "Access to Sueño rooftop from 10pm"
+      "Required shared set menu (crispy duck churro, scallop ceviche, fire-kissed quail)",
+      "Full beverage list on consumption",
+      "DJ in Norté Bar",
+      "Candlelit dining room"
     ],
     "fireworks": "No direct view",
     "age": "18+",
-    "url": "https://www.norte.restaurant/",
+    "url": "https://www.friendsof.com.au/happenings/new-years-eve-norte",
     "featured": false,
-    "blurb": "A moody nine-course dinner with matched wines, then up to the Sueño rooftop for the countdown."
+    "blurb": "A candlelit, fire-cooked shared feast at Norté, with a DJ in the bar as the night builds towards midnight."
   },
   {
     "slug": "juju-mermaid-beach-nye",
@@ -558,18 +562,18 @@
       "dining",
       "budget"
     ],
-    "price_from": 49,
-    "price_text": "GA $49; restaurant set menu $99; rooftop package $229 (2025 prices, TBC)",
-    "time": "Seatings 6:00pm & 8:30pm; rooftop sunset to late",
+    "price_from": 99,
+    "price_text": "Rooftop GA $99; dinner (6pm or 8:30pm sitting) $119; dinner + rooftop 2-hr drinks $199; rooftop celebration 4-hr drinks + canapés $229 (+ booking fee, 2026)",
+    "time": "Dinner sittings 6:00pm & 8:30pm; rooftop from 8:00pm; drinks until 3:00am",
     "includes": [
-      "Champagne on arrival (rooftop package)",
-      "Premium drinks and canapés",
-      "DJ",
-      "Restaurant set menu option"
+      "Set menu dinner with champagne on arrival",
+      "Rooftop live DJs until 3am",
+      "Balloon drops and venue theming",
+      "Premium beverage package options"
     ],
     "fireworks": "Rooftop (check sightline)",
     "age": "18+",
-    "url": "https://www.jujumermaidbeach.com.au/",
+    "url": "https://reservations.lunagroup.com.au/tix/juju-nye-2026",
     "featured": false,
     "blurb": "A multi-level restaurant and rooftop bar with something at every price, from a $49 GA ticket to a full rooftop package."
   },
@@ -585,18 +589,19 @@
       "budget"
     ],
     "price_from": 199,
-    "price_text": "$199 per adult (2025 price, TBC)",
+    "price_text": "$199 (2026)",
     "time": "Evening, until the early hours",
     "includes": [
       "Ghost Train ride",
-      "3-course dinner",
-      "Cabaret variety show",
-      "Midnight sparkling toast in a souvenir flute",
-      "Live band and DJ after the show"
+      "Seasonal three-course meal",
+      "Three-part live variety show",
+      "Live performance into the midnight countdown",
+      "Souvenir flute with bubbles at midnight",
+      "DJ set after midnight"
     ],
     "fireworks": "No view",
     "age": "18+ (adults only)",
-    "url": "https://draculas.com.au/about/news/nye-at-draculasgoldcoast",
+    "url": "https://draculas.com.au/about/news/nye-2026",
     "featured": false,
     "blurb": "A Gold Coast institution: dinner, a comedy and cabaret show and a midnight toast, then dancing until late."
   },
@@ -609,18 +614,18 @@
     "categories": [
       "dining"
     ],
-    "price_from": 229,
-    "price_text": "$229pp (2025 price, TBC)",
-    "time": "Seatings 5:00pm or 8:00pm",
+    "price_from": 99,
+    "price_text": "Late sitting $99 per adult incl. booking fee; drinks extra. Early sitting à la carte (2026)",
+    "time": "Early sitting 5:00pm – 7:30pm (all ages, à la carte); late sitting 8:00pm – midnight (18+)",
     "includes": [
-      "3-hour set menu",
-      "Beverage package",
+      "3-course set menu (late sitting)",
+      "Cash bar",
       "Entertainment",
-      "Access to the festivities on The Lawn"
+      "Access to The Lawn and midnight fireworks"
     ],
     "fireworks": "Midnight (The Star display)",
-    "age": "Check with venue",
-    "url": "https://www.star.com.au/goldcoast/whats-on/new-years-eve",
+    "age": "All ages early; 18+ late",
+    "url": "https://www.eventbrite.com.au/e/new-years-eve-at-garden-kitchen-bar-restaurant-tickets-2001424016109",
     "featured": false,
     "blurb": "A set menu and drinks package at The Star, plus access to the party on The Lawn, close to the Broadbeach fireworks."
   },
@@ -661,17 +666,17 @@
       "budget"
     ],
     "price_from": 199,
-    "price_text": "$199 per adult (2025 price, TBC)",
-    "time": "From 8:30pm",
+    "price_text": "Late sitting $199 per adult incl. booking fee; early sitting à la carte (2026)",
+    "time": "Early 5:30pm – 7:45pm (all ages); late 8:30pm – midnight (18+)",
     "includes": [
-      "3-course Italian menu",
-      "3.5-hour drinks package",
-      "Live music and local DJ",
-      "Poolside fireworks views"
+      "4-course Italian set menu (late sitting)",
+      "3.5-hour beverage package",
+      "Live entertainment",
+      "Midnight fireworks from the Cucina Vivo Terrace"
     ],
     "fireworks": "Midnight (poolside)",
-    "age": "Check with venue",
-    "url": "https://www.star.com.au/goldcoast/restaurants/cucina-vivo",
+    "age": "All ages early; 18+ late",
+    "url": "https://www.eventbrite.com.au/e/new-years-eve-at-cucina-vivo-the-star-gold-coast-tickets-2001429604825",
     "featured": false,
     "blurb": "Italian dinner, a long drinks package and a DJ by the pool at The Star, with the midnight fireworks overhead."
   },
@@ -703,7 +708,7 @@
   },
   {
     "slug": "meltemi-broadbeach-nye",
-    "name": "Meltemi NYE: Sunset on the Aegean & Aegean After Dark",
+    "name": "Meltemi NYE: Aegean After Dark",
     "venue": "Meltemi Mediterrania",
     "suburb": "Broadbeach",
     "area": "Broadbeach & Mermaid Beach",
@@ -712,18 +717,19 @@
       "family",
       "budget"
     ],
-    "price_from": 99,
-    "price_text": "Early $99; late $169 (2025 prices, TBC)",
-    "time": "Early 4:30pm – 7:00pm; late from 7:30pm",
+    "price_from": 175,
+    "price_text": "Aegean After Dark $175 adult / $55 kids; early Family Dinner à la carte (2026)",
+    "time": "Family dinner bookings 4:00pm – 4:45pm (90 mins); Aegean After Dark from 6:45pm (one seating)",
     "includes": [
-      "Mediterranean banquet",
-      "Spritz on arrival",
-      "Live music",
-      "Kids menu available"
+      "Greek banquet menu",
+      "Live music by Mihali 7pm – 10pm",
+      "Traditional plate smashing",
+      "Blue and white dress theme",
+      "Early à la carte family dinner option"
     ],
     "fireworks": "8pm & midnight nearby (Kurrawa Park)",
     "age": "All ages",
-    "url": "https://meltemi.com.au/",
+    "url": "https://www.meltemi.com.au/new-years-eve-at-meltemi",
     "featured": false,
     "blurb": "A Greek-style banquet in Broadbeach with an early sitting that suits families and a later one that runs into the night."
   },
@@ -763,19 +769,19 @@
       "fine-dining",
       "beachfront"
     ],
-    "price_from": 550,
-    "price_text": "$550pp (2025 price, TBC)",
+    "price_from": 298,
+    "price_text": "$298pp set menu incl. glass of champagne; 15% holiday surcharge applies (2026)",
     "time": "8:00pm – 12:30am",
     "includes": [
-      "Seafood tower with caviar, oysters, prawns and bugs",
-      "Wood-fired Wagyu sirloin",
-      "Bombe Alaska",
-      "4.5-hour premium beverage package",
-      "Live music"
+      "Welcome Champagne and caviar bump",
+      "Oysters, crudo, burrata and foie gras mousse starters",
+      "Woodfired Kidman OP rib or charcoal market fish",
+      "Haven Bombe Alaska",
+      "Dinner then disco dancing"
     ],
     "fireworks": "No council display at Burleigh in 2025",
     "age": "18+",
-    "url": "https://mondrianhotels.com/gold-coast/events/new-years-eve-at-mondrian-gold-coast/",
+    "url": "https://mondrianhotels.com/gold-coast/events/festive-at-mondrian/",
     "featured": false,
     "blurb": "The most lavish dinner on the southern Gold Coast: an oceanfront seafood feast with a beverage package that lasts until after midnight."
   },
@@ -790,24 +796,24 @@
       "family",
       "budget"
     ],
-    "price_from": 150,
-    "price_text": "Early $150 adult / $75 child; late $250 / $125 (2025 prices, TBC)",
+    "price_from": 198,
+    "price_text": "$198pp sharing set menu; 15% holiday surcharge applies (2026)",
     "time": "Early 5:30pm – 8:00pm; late 8:30pm – 12:30am",
     "includes": [
-      "3-course Italian menu",
-      "Live music (early), DJ sets (late)",
-      "Child pricing for ages 2–12",
-      "Drinks on consumption (early sitting)"
+      "Italian sharing set menu",
+      "Woodfired cannelloni",
+      "Phoenix Wagyu ribeye and roasted bay bugs",
+      "LiTO signature tiramisu"
     ],
     "fireworks": "No council display at Burleigh in 2025",
     "age": "All ages",
-    "url": "https://mondrianhotels.com/gold-coast/events/new-years-eve-at-mondrian-gold-coast/",
+    "url": "https://mondrianhotels.com/gold-coast/events/festive-at-mondrian/",
     "featured": false,
     "blurb": "An Italian dinner with two sittings: an early family-friendly one and a later one with DJs and a party feel."
   },
   {
     "slug": "rick-shores-nye-by-the-sea",
-    "name": "NYE by the Sea at Rick Shores",
+    "name": "Masquerade by the Sea at Rick Shores",
     "venue": "Rick Shores, 3/43 Goodwin Terrace",
     "suburb": "Burleigh Heads",
     "area": "Burleigh Heads & Miami",
@@ -818,18 +824,18 @@
       "party"
     ],
     "price_from": 450,
-    "price_text": "$450pp (2025 price, TBC)",
-    "time": "From 8:30pm",
+    "price_text": "$450pp (2026)",
+    "time": "8:30pm – 12:30am",
     "includes": [
-      "Canapé-style stand-up event",
-      "Signature Rick Shores dishes",
-      "Free-flowing beverages",
-      "DJ sets",
+      "Canapés",
+      "4-hour beverage package (bubbles and classic cocktails)",
+      "DJ Shimmy all night",
+      "Masquerade theme",
       "Waves right below the deck"
     ],
     "fireworks": "No council display at Burleigh in 2025",
     "age": "18+",
-    "url": "https://www.rickshores.com.au/",
+    "url": "https://www.friendsof.com.au/happenings/masquerade-by-the-sea",
     "featured": false,
     "blurb": "One of the Gold Coast's best-known restaurants turns into a stand-up party on the sand's edge at Burleigh."
   },
@@ -845,17 +851,17 @@
       "family"
     ],
     "price_from": 229,
-    "price_text": "Seafood buffet $229pp; six-course degustation $309pp (2025 prices, TBC)",
-    "time": "From 5:30pm",
+    "price_text": "Cove Café seafood buffet $229 adult / $109 child (5–12), under 4 free; The Fireplace six-course degustation with matched wines $319 (adults only) (2026)",
+    "time": "Buffet from 5:00pm (2-hour seatings); degustation 6:00pm; Lagoon Beach party 6pm – midnight",
     "includes": [
-      "Seafood buffet at Cove Café or degustation at The Fireplace",
-      "Lagoon-side celebration with live DJ (6pm – midnight)",
+      "Seafood buffet at Cove Café or degustation with matching wines at The Fireplace",
+      "Lagoon Beach 'Neon Nights' celebration with live DJ (for diners and in-house guests)",
       "Jetpack show at 9pm",
       "Midnight fireworks"
     ],
     "fireworks": "Midnight (resort display)",
     "age": "Check with venue",
-    "url": "https://www.sanctuarycove.intercontinental.com/dining/festive-events/",
+    "url": "https://www.sanctuarycove.intercontinental.com/events/new-years-eve/",
     "featured": false,
     "blurb": "A resort night out in the northern Gold Coast, with a lagoon-side party, a 9pm jetpack show and fireworks at midnight."
   },
@@ -883,7 +889,7 @@
     ],
     "fireworks": "8pm & midnight",
     "age": "All ages",
-    "url": "https://www.goldcoast.qld.gov.au/Council/City-news/New-Years-Eve",
+    "url": "https://www.whatsongoldcoast.au/All-events/New-Years-Eve-in-Surfers-Paradise",
     "featured": true,
     "blurb": "The Gold Coast's biggest free NYE gathering: two fireworks shows over the ocean from the beach in front of the Surfers Paradise sign."
   },
@@ -911,7 +917,7 @@
     ],
     "fireworks": "8pm & midnight",
     "age": "All ages",
-    "url": "https://www.goldcoast.qld.gov.au/Council/City-news/New-Years-Eve",
+    "url": "https://www.whatsongoldcoast.au/All-events/New-Years-Eve-in-Broadbeach",
     "featured": false,
     "blurb": "A roomier alternative to Surfers, with parkland to spread out on and both council fireworks shows."
   },
@@ -929,22 +935,22 @@
     ],
     "price_from": 0,
     "price_text": "Free, no ticket needed",
-    "time": "Fireworks 9:00pm & midnight (QLD time)",
+    "time": "Fireworks 8:00pm & midnight (QLD time)",
     "includes": [
-      "Free 9pm fireworks",
+      "Free 8pm family fireworks",
       "Midnight fireworks (Queensland time)",
       "Marine Parade cafes and pubs nearby",
       "Relaxed southern-end crowd"
     ],
-    "fireworks": "9pm & midnight (QLD time)",
+    "fireworks": "8pm & midnight (QLD time)",
     "age": "All ages",
-    "url": "https://www.goldcoast.qld.gov.au/Council/City-news/New-Years-Eve",
+    "url": "https://www.whatsongoldcoast.au/All-events/New-Years-Eve-in-Coolangatta",
     "featured": false,
     "blurb": "The southern Gold Coast's free fireworks. Remember that Tweed Heads, a few streets away in NSW, is an hour ahead."
   },
   {
     "slug": "broadwater-parklands-nye-by-the-sea",
-    "name": "New Year's Eve by the Sea, Broadwater Parklands",
+    "name": "New Year's Eve at Broadwater Parklands",
     "venue": "Broadwater Parklands (The Great Lawn)",
     "suburb": "Southport",
     "area": "Southport & Broadwater",
@@ -955,17 +961,16 @@
     ],
     "price_from": 0,
     "price_text": "Free, alcohol-free event",
-    "time": "4:00pm – 8:00pm, fireworks 8:00pm",
+    "time": "5:00pm – 8:00pm, fireworks 8:00pm",
     "includes": [
-      "Two live bands",
+      "42BAND and a DJ",
       "Food trucks",
-      "Kids activities: bubbles, face painting, crafts",
-      "8pm fireworks over the Broadwater",
-      "Alcohol-free family event"
+      "Free kids' activities",
+      "8pm fireworks over the Broadwater"
     ],
     "fireworks": "8pm",
     "age": "All ages",
-    "url": "https://www.goldcoast.qld.gov.au/Council/City-news/New-Years-Eve",
+    "url": "https://www.whatsongoldcoast.au/All-events/New-Years-Eve-at-Broadwater-Parklands",
     "featured": false,
     "blurb": "An alcohol-free family afternoon on the Broadwater with bands, food trucks and kids activities, finishing with 8pm fireworks."
   },
@@ -984,13 +989,14 @@
     "price_text": "Free",
     "time": "5:00pm – 9:00pm, fireworks 9:00pm",
     "includes": [
-      "Community entertainment from 5pm",
-      "9pm fireworks over the Broadwater",
-      "Waterfront parkland and cafes"
+      "Ultimate Decades Party: 70s vs 80s Dance-Off on the main stage",
+      "Free face painting, giant bubbles and kids zone",
+      "Lions Club sausage sizzle and food",
+      "9pm fireworks over the Broadwater"
     ],
     "fireworks": "9pm",
     "age": "All ages",
-    "url": "https://www.whatsongoldcoast.au/All-events/Paradise-Point-New-Years-Eve-Fireworks-1",
+    "url": "https://www.whatsongoldcoast.au/All-events/Paradise-Point-New-Years-Eve",
     "featured": false,
     "blurb": "A local favourite on the northern Broadwater, with entertainment from 5pm and fireworks at 9pm."
   },
@@ -1016,7 +1022,7 @@
     ],
     "fireworks": "8pm",
     "age": "All ages",
-    "url": "https://www.whatsongoldcoast.au/All-events/New-Years-Eve-in-Coomera",
+    "url": "https://www.whatsongoldcoast.au/All-events/New-Years-Eve-in-Coomera-1",
     "featured": false,
     "blurb": "A free early family celebration in the northern growth suburbs, with a Park & Ride shuttle so you can skip the parking."
   },
@@ -1048,7 +1054,7 @@
   },
   {
     "slug": "robina-town-centre-glitter-glow",
-    "name": "NYE Glitter & Glow Party, Robina Town Centre",
+    "name": "NYE at Robina Town Centre",
     "venue": "The Promenade, Robina Town Centre",
     "suburb": "Robina",
     "area": "Robina & Varsity Lakes",
@@ -1069,7 +1075,7 @@
     ],
     "fireworks": "Around 8pm (times have varied)",
     "age": "All ages",
-    "url": "https://robinatowncentre.qicre.com/promotions/new-years-eve",
+    "url": "https://robinatowncentre.qicre.com/whats-on/events/Christmas/new-year-eve/",
     "featured": false,
     "blurb": "A shopping-centre family party with carnival rides and an early fireworks show, and plenty of parking nearby."
   },
@@ -1085,19 +1091,489 @@
       "family",
       "party"
     ],
-    "price_from": 0,
-    "price_text": "Free fireworks viewing; seafood buffet and party ticketed (2025, TBC)",
-    "time": "From 5:30pm; fireworks 9:00pm & midnight",
+    "price_from": 95,
+    "price_text": "Seafood buffet $95 adult / $28 child (4–12), 3 and under free (2026)",
+    "time": "Buffet from 5:30pm; fireworks 9:00pm & midnight",
     "includes": [
-      "Two free fireworks shows over the oval (about 10 and 5 minutes)",
-      "Ticketed all-you-can-eat seafood buffet (2025)",
-      "Live band",
-      "Club bars and dining"
+      "All-you-can-eat seafood buffet in Frenzy Food Court",
+      "Glass of bubbly",
+      "Live band Charlie Bravo",
+      "Family 9pm and midnight fireworks shows"
     ],
     "fireworks": "9pm & midnight",
     "age": "All ages",
-    "url": "https://southportsharks.com.au/event/new-years-eve-fireworks/",
+    "url": "https://southportsharks.com.au/nye-at-sharks/",
     "featured": false,
-    "blurb": "The Sharks club runs its own 9pm and midnight fireworks over the oval, free to watch, with a ticketed seafood buffet inside."
+    "blurb": "A family seafood buffet and live band at Southport Sharks, with fireworks over the precinct at 9pm and midnight."
+  },
+  {
+    "slug": "koi-broadbeach-nye",
+    "name": "New Year's Eve at Koi Broadbeach",
+    "venue": "Koi Broadbeach, 89 Surf Parade",
+    "suburb": "Broadbeach",
+    "area": "Broadbeach & Mermaid Beach",
+    "categories": [
+      "dining",
+      "party"
+    ],
+    "price_from": 175,
+    "price_text": "$175pp (2026)",
+    "time": "From 8:00pm",
+    "includes": [
+      "Four-course set menu",
+      "Drink on arrival",
+      "Live music by 33Red"
+    ],
+    "fireworks": "8pm & midnight nearby (Kurrawa Park)",
+    "age": "Check with venue",
+    "url": "https://gennarigroup.com.au/events/koi-broadbeach-new-years-eve-2026",
+    "featured": false,
+    "blurb": "A four-course dinner with a drink on arrival and live music from 33Red in the heart of Broadbeach."
+  },
+  {
+    "slug": "maggie-choo-nye",
+    "name": "New Year's Eve at Maggie Choo",
+    "venue": "Maggie Choo, 89 Surf Parade",
+    "suburb": "Broadbeach",
+    "area": "Broadbeach & Mermaid Beach",
+    "categories": [
+      "dining"
+    ],
+    "price_from": null,
+    "price_text": "Early dining à la carte from 5pm; from 8pm $169pp minimum spend on food and drinks (2026)",
+    "time": "Early sittings 5:00pm – 5:30pm; celebrations from 8:00pm",
+    "includes": [
+      "Bold Asian share plates",
+      "Cocktail list",
+      "À la carte early dining",
+      "Late seating with minimum spend redeemable on food and drinks"
+    ],
+    "fireworks": "8pm & midnight nearby (Kurrawa Park)",
+    "age": "Check with venue",
+    "url": "https://gennarigroup.com.au/events/maggie-choo-new-years-eve-broadbeach-2026",
+    "featured": false,
+    "blurb": "Asian share plates and cocktails in Broadbeach, with early à la carte sittings or a later minimum-spend table for the countdown."
+  },
+  {
+    "slug": "roosevelt-lounge-nye",
+    "name": "New Year's Eve at The Roosevelt Lounge",
+    "venue": "The Roosevelt Lounge, 75 Surf Parade",
+    "suburb": "Broadbeach",
+    "area": "Broadbeach & Mermaid Beach",
+    "categories": [
+      "party"
+    ],
+    "price_from": null,
+    "price_text": "Reservations recommended; no ticket price published",
+    "time": "From the afternoon until late",
+    "includes": [
+      "1920s-inspired cocktail lounge",
+      "Crafted cocktails",
+      "Intimate countdown atmosphere"
+    ],
+    "fireworks": "8pm & midnight nearby (Kurrawa Park)",
+    "age": "18+",
+    "url": "https://gennarigroup.com.au/events/roosevelt-lounge-new-years-eve-broadbeach-2026",
+    "featured": false,
+    "blurb": "A sophisticated cocktail-bar countdown in a 1920s-style lounge on Surf Parade."
+  },
+  {
+    "slug": "loose-moose-nye",
+    "name": "New Year's Eve at The Loose Moose",
+    "venue": "The Loose Moose, 75 Surf Parade",
+    "suburb": "Broadbeach",
+    "area": "Broadbeach & Mermaid Beach",
+    "categories": [
+      "party"
+    ],
+    "price_from": null,
+    "price_text": "No set menu or ticket; bookings for groups of 6+, walk-ins welcome",
+    "time": "From the afternoon until late",
+    "includes": [
+      "Pub classics",
+      "Cold beers",
+      "Group bookings for 6+",
+      "Walk-ins welcome"
+    ],
+    "fireworks": "8pm & midnight nearby (Kurrawa Park)",
+    "age": "Check with venue",
+    "url": "https://gennarigroup.com.au/events/loose-moose-new-years-eve-broadbeach-2026",
+    "featured": false,
+    "blurb": "A no-fuss pub New Year's Eve in Broadbeach, a short walk from the Kurrawa fireworks."
+  },
+  {
+    "slug": "palette-hota-nye",
+    "name": "New Year's Eve at Palette Restaurant, HOTA",
+    "venue": "Palette Restaurant, HOTA, 135 Bundall Rd",
+    "suburb": "Surfers Paradise",
+    "area": "Surfers Paradise",
+    "categories": [
+      "dining",
+      "fine-dining"
+    ],
+    "price_from": 300,
+    "price_text": "$300pp (2026)",
+    "time": "4.5-hour dinner",
+    "includes": [
+      "Glass of Perrier-Jouët on arrival",
+      "Five-course dinner by Executive Chef Dayan Hartill-Law",
+      "4.5-hour premium beverage package",
+      "Take-home gift"
+    ],
+    "fireworks": "Check sightline",
+    "age": "Check with venue",
+    "url": "https://hota.com.au/events/palette-new-years-eve-2026",
+    "featured": false,
+    "blurb": "An intimate five-course dinner at HOTA's Palette with Perrier-Jouët on arrival and a 4.5-hour premium drinks package."
+  },
+  {
+    "slug": "aviary-rooftop-southport-sharks-nye",
+    "name": "A Court of Stars & Shadows at Aviary Rooftop Bar",
+    "venue": "Aviary Rooftop Bar, Southport Sharks, cnr Olsen & Musgrave Ave",
+    "suburb": "Southport",
+    "area": "Southport & Broadwater",
+    "categories": [
+      "party",
+      "rooftop"
+    ],
+    "price_from": 159,
+    "price_text": "Early bird $159 (first 40); GA $179; cocktail add-on $39 (2026, booking fees included)",
+    "time": "From 8:00pm",
+    "includes": [
+      "4.5-hour beverage package (beer, wine, premium spirits)",
+      "Roaming canapés and wood-fired pizzas",
+      "Sparkling rosé champagne tower",
+      "DJ Marea",
+      "Masquerade best-dressed competition",
+      "Midnight rooftop pyrotechnics"
+    ],
+    "fireworks": "9pm & midnight (Sharks precinct) plus rooftop pyrotechnics",
+    "age": "18+",
+    "url": "https://aviary.southportsharks.com.au/events/new-years-eve/",
+    "featured": false,
+    "blurb": "A masquerade rooftop party at Southport Sharks with a 4.5-hour drinks package, champagne tower and a midnight rooftop countdown."
+  },
+  {
+    "slug": "kaktus-bar-southport-sharks-nye",
+    "name": "A Golden Affair at Kaktus Bar",
+    "venue": "Kaktus Bar, Southport Sharks, cnr Olsen & Musgrave Ave",
+    "suburb": "Southport",
+    "area": "Southport & Broadwater",
+    "categories": [
+      "party",
+      "dining"
+    ],
+    "price_from": 59,
+    "price_text": "$59pp (2026)",
+    "time": "From 7:00pm; food 7:00pm – 9:30pm",
+    "includes": [
+      "Margarita on arrival",
+      "Guacamole and tortilla chips",
+      "Shared Mexican starters",
+      "Feast of signature tacos",
+      "Prime viewing of the 9pm and midnight fireworks"
+    ],
+    "fireworks": "9pm & midnight",
+    "age": "18+",
+    "url": "https://kaktus.southportsharks.com.au/events/new-years-eve/",
+    "featured": false,
+    "blurb": "A Mexican fiesta at Southport Sharks with a margarita on arrival, a taco feast and views of both fireworks shows."
+  },
+  {
+    "slug": "the-star-lawn-hoedown-nye",
+    "name": "Country Hoedown on The Lawn at The Star",
+    "venue": "The Lawn, Garden Kitchen & Bar, The Star Gold Coast, 1 Casino Dr",
+    "suburb": "Broadbeach",
+    "area": "Broadbeach & Mermaid Beach",
+    "categories": [
+      "party",
+      "family"
+    ],
+    "price_from": null,
+    "price_text": "Walk-ins subject to capacity; reserved picnic table $250 for up to 8 (18+, incl. booking fee) (2026)",
+    "time": "6:00pm – 1:00am; fireworks 9pm & midnight",
+    "includes": [
+      "Line dancing and country music",
+      "Family entertainment and face painting early evening",
+      "Picnic table package with two platters and arrival drinks",
+      "DJ late into the night",
+      "Exclusive viewing of the 9pm and midnight fireworks"
+    ],
+    "fireworks": "9pm & midnight (The Star display)",
+    "age": "All ages until 9:30pm, then 18+",
+    "url": "https://www.eventbrite.com.au/e/new-years-eve-at-garden-kitchen-bar-the-lawn-tickets-2001422175604",
+    "featured": false,
+    "blurb": "A country-themed NYE on The Star's lawn with line dancing, family fun early on and fireworks at 9pm and midnight."
+  },
+  {
+    "slug": "nineteen-white-party-nye",
+    "name": "New Year's Eve White Party at Nineteen at The Star Bar",
+    "venue": "Nineteen at The Star Bar, Level 19, The Darling",
+    "suburb": "Broadbeach",
+    "area": "Broadbeach & Mermaid Beach",
+    "categories": [
+      "party",
+      "rooftop"
+    ],
+    "price_from": 50,
+    "price_text": "GA $50 incl. two drink vouchers; booth packages $1,500 (10 guests) to $3,000 (2026)",
+    "time": "6:00pm – late",
+    "includes": [
+      "Rooftop bar entry",
+      "Two drink vouchers",
+      "Entertainment",
+      "White party theme",
+      "Booth packages with bottles for groups"
+    ],
+    "fireworks": "9pm & midnight (elevated views)",
+    "age": "18+",
+    "url": "https://www.eventbrite.com.au/e/new-years-eve-white-party-at-nineteen-at-the-star-bar-tickets-2003096034160",
+    "featured": false,
+    "blurb": "A white-themed rooftop bar party 19 floors above Broadbeach, with entry including two drinks."
+  },
+  {
+    "slug": "bingo-loco-the-star-nye",
+    "name": "New Year's Eve Bingo Loco at The Star",
+    "venue": "The Star Gold Coast, 1 Casino Dr",
+    "suburb": "Broadbeach",
+    "area": "Broadbeach & Mermaid Beach",
+    "categories": [
+      "party"
+    ],
+    "price_from": 79,
+    "price_text": "$79 (2026, Eventbrite)",
+    "time": "8:30pm – 11:30pm, then fireworks and DJ on The Lawn",
+    "includes": [
+      "Rave bingo show with DJs and MCs",
+      "Dance-offs and lip-sync battles",
+      "Confetti and prizes",
+      "Finishes in time for the midnight fireworks"
+    ],
+    "fireworks": "Midnight (The Star display)",
+    "age": "18+",
+    "url": "https://www.eventbrite.com.au/e/new-years-eve-bingo-loco-at-the-star-gold-coast-tickets-2003273716613",
+    "featured": false,
+    "blurb": "The party-rave bingo show takes over The Star for NYE, wrapping up in time for the midnight fireworks."
+  },
+  {
+    "slug": "jureaka-yacht-party-nye",
+    "name": "Gold Coast Yacht Party NYE",
+    "venue": "110ft superyacht, boarding 1 Muriel Henchman Drive",
+    "suburb": "Main Beach",
+    "area": "On the Broadwater",
+    "categories": [
+      "cruise",
+      "party",
+      "broadwater"
+    ],
+    "price_from": 187,
+    "price_text": "From about $187 incl. Eventbrite fees (2026)",
+    "time": "Board 8:30pm, depart 9:00pm, 4-hour cruise",
+    "includes": [
+      "Welcome drink on arrival",
+      "Cheese platters and grazing food",
+      "House, dance and party anthems",
+      "Two levels of a 110ft superyacht",
+      "Midnight fireworks on the Broadwater"
+    ],
+    "fireworks": "Midnight",
+    "age": "18+",
+    "url": "https://www.eventbrite.com.au/e/gold-coast-yacht-party-nye-2026-tickets-2002192916912",
+    "featured": false,
+    "blurb": "A four-hour superyacht party on the Broadwater for 140+ guests, cruising into the midnight fireworks."
+  },
+  {
+    "slug": "north-burleigh-drone-show-nye",
+    "name": "North Burleigh NYE Drone Show VIP Experiences",
+    "venue": "North Burleigh Surf Life Saving Club, 293 The Esplanade",
+    "suburb": "Miami",
+    "area": "Burleigh Heads & Miami",
+    "categories": [
+      "party",
+      "beachfront"
+    ],
+    "price_from": 90,
+    "price_text": "The Green Room $90pp; Sandfire Cocktail Bar and Celestial Beach Pop-Up Bar from $160pp (2026)",
+    "time": "VIP packages 5:30pm – 8:30pm; 500-drone show; Remedy live from 8:45pm",
+    "includes": [
+      "500-drone light show over the ocean",
+      "Food and beverage packages in three VIP areas",
+      "Beachfront cocktails and canapés",
+      "Remedy live in the main bar after the show"
+    ],
+    "fireworks": "Drone show (no fireworks)",
+    "age": "18+ (VIP packages)",
+    "url": "https://www.eventbrite.com.au/e/gold-coasts-first-ever-nye-drone-show-vip-packages-18-tickets-2003045051670",
+    "featured": false,
+    "blurb": "VIP food and drink packages at North Burleigh SLSC for the Gold Coast's first New Year's Eve drone show over the ocean."
+  },
+  {
+    "slug": "hairy-marys-saints-sinners-nye",
+    "name": "Saints & Sinners NYE at Hairy Mary's",
+    "venue": "Hairy Mary's, 7 Surfers Avenue",
+    "suburb": "Mermaid Beach",
+    "area": "Broadbeach & Mermaid Beach",
+    "categories": [
+      "party"
+    ],
+    "price_from": 65,
+    "price_text": "About $65 incl. Eventbrite fees (2026)",
+    "time": "7:00pm – 3:00am (doors 6:30pm)",
+    "includes": [
+      "Headliner Spankie Jackzon",
+      "Production drag shows",
+      "DJs",
+      "Outdoor courtyard and two bars"
+    ],
+    "fireworks": "Nearby (Kurrawa Park)",
+    "age": "18+",
+    "url": "https://www.eventbrite.com.au/e/nye-2026-saints-sinners-mermaid-beach-ft-spankie-jackzon-tickets-2004341535488",
+    "featured": false,
+    "blurb": "An inclusive angels-and-demons party in Mermaid Beach with drag shows, DJs and late-night mayhem until 3am."
+  },
+  {
+    "slug": "retros-studio-54-nye",
+    "name": "Studio 54 New Year's Eve at Retro's",
+    "venue": "Retro's Gold Coast, 3/15 Orchid Ave",
+    "suburb": "Surfers Paradise",
+    "area": "Surfers Paradise",
+    "categories": [
+      "party"
+    ],
+    "price_from": 12,
+    "price_text": "Tickets from $12.25; final release $44.90 (2026, Oztix)",
+    "time": "From 8:00pm",
+    "includes": [
+      "Studio 54 disco theme",
+      "Disco classics and throwback hits",
+      "Dress to dazzle"
+    ],
+    "fireworks": "Short walk to the beach for midnight",
+    "age": "18+",
+    "url": "https://retrosgoldcoast.com.au/events/new-years-eve/",
+    "featured": false,
+    "blurb": "A glitter-soaked Studio 54 disco night on Orchid Avenue, steps from the Surfers Paradise fireworks."
+  },
+  {
+    "slug": "wallaby-hotel-nye",
+    "name": "NYE at the Wallaby Hotel",
+    "venue": "Wallaby Hotel, 43 Railway Street",
+    "suburb": "Mudgeeraba",
+    "area": "Robina & Varsity Lakes",
+    "categories": [
+      "party"
+    ],
+    "price_from": 0,
+    "price_text": "Free entry all night (2026)",
+    "time": "Evening until late",
+    "includes": [
+      "Alter Egos live",
+      "Free entry",
+      "Pub bar and dining"
+    ],
+    "fireworks": "No view",
+    "age": "18+",
+    "url": "https://wallabyhotel.com.au/events/nye-at-wallaby/",
+    "featured": false,
+    "blurb": "A free-entry local pub NYE in Mudgeeraba with cover band Alter Egos playing to the countdown."
+  },
+  {
+    "slug": "hope-island-tavern-kids-disco-nye",
+    "name": "Little Legends, Big NYE Kids Disco at Hope Island Tavern",
+    "venue": "Hope Island Tavern, 93 Broadwater Ave",
+    "suburb": "Hope Island",
+    "area": "Northern Gold Coast",
+    "categories": [
+      "family",
+      "dining"
+    ],
+    "price_from": null,
+    "price_text": "Table bookings; à la carte menu (no ticket price published)",
+    "time": "Kids disco 3:00pm – 6:00pm; bookings from 2:30pm",
+    "includes": [
+      "Afternoon kids disco",
+      "Full à la carte menu in the Bistro and Beer Garden",
+      "Family-friendly early celebration"
+    ],
+    "fireworks": "No view",
+    "age": "All ages",
+    "url": "https://hopeislandtavern.com.au/events/new-years-eve/",
+    "featured": false,
+    "blurb": "An afternoon kids' disco with bistro dining, so families can celebrate early."
+  },
+  {
+    "slug": "runaway-bay-tavern-family-nye",
+    "name": "Family Fun New Year's Eve at Runaway Bay Tavern",
+    "venue": "Runaway Bay Tavern, 10-12 Lae Dr",
+    "suburb": "Runaway Bay",
+    "area": "Northern Gold Coast",
+    "categories": [
+      "family",
+      "dining"
+    ],
+    "price_from": null,
+    "price_text": "Table bookings; food and drinks on consumption",
+    "time": "5:00pm – 7:30pm",
+    "includes": [
+      "Early evening family entertainment",
+      "Bistro food",
+      "Drinks on consumption"
+    ],
+    "fireworks": "No view",
+    "age": "All ages",
+    "url": "https://runawaybaytavern.com.au/events/family-fun-new-years-eve/",
+    "featured": false,
+    "blurb": "An early-evening family NYE at the local tavern with entertainment for the kids."
+  },
+  {
+    "slug": "boomerang-hills-nye",
+    "name": "NYE at the Hills, Boomerang Hills",
+    "venue": "Boomerang Hills, 55 Johns Road",
+    "suburb": "Mudgeeraba",
+    "area": "Robina & Varsity Lakes",
+    "categories": [
+      "family"
+    ],
+    "price_from": 0,
+    "price_text": "Free entry (registration encouraged); food, drinks and putt putt extra",
+    "time": "4:00pm – 8:00pm, early countdown",
+    "includes": [
+      "Live DJ",
+      "Jumping castle",
+      "Reptile encounters",
+      "Ice cream truck",
+      "Putt putt (extra)",
+      "Early family countdown"
+    ],
+    "fireworks": "No fireworks (early countdown)",
+    "age": "All ages",
+    "url": "https://www.eventbrite.com.au/e/nye-at-the-hills-tickets-2004470572441",
+    "featured": false,
+    "blurb": "A free family afternoon in the hinterland foothills with a DJ, jumping castle, reptiles and an early countdown."
+  },
+  {
+    "slug": "jw-marriott-citrique-nye",
+    "name": "New Year's Eve at Citrique, JW Marriott",
+    "venue": "Citrique, JW Marriott Gold Coast Resort & Spa, 158 Ferny Ave",
+    "suburb": "Surfers Paradise",
+    "area": "Surfers Paradise",
+    "categories": [
+      "dining",
+      "family"
+    ],
+    "price_from": null,
+    "price_text": "Price not published online; book via the resort",
+    "time": "Two sittings: 5:30pm – 7:30pm or 8:00pm – 10:00pm",
+    "includes": [
+      "Elevated buffet with prime rib, whole salmon and snow crab",
+      "Welcome glass of French Champagne",
+      "Live duo entertainment",
+      "Misono teppanyaki banquet alternative (5:00pm – 8:30pm, 2-hour drinks)"
+    ],
+    "fireworks": "Short walk to the beach for 8pm & midnight",
+    "age": "Check with venue",
+    "url": "https://www.marriott.com/en-us/hotels/oolsp-jw-marriott-gold-coast-resort-and-spa/experiences/holidays/",
+    "featured": false,
+    "blurb": "A Champagne buffet with prime rib and snow crab at JW Marriott, in early or late sittings close to the Surfers Paradise fireworks."
   }
 ]
