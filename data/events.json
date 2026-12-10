@@ -1575,5 +1575,567 @@
     "url": "https://www.marriott.com/en-us/hotels/oolsp-jw-marriott-gold-coast-resort-and-spa/experiences/holidays/",
     "featured": false,
     "blurb": "A Champagne buffet with prime rib and snow crab at JW Marriott, in early or late sittings close to the Surfers Paradise fireworks."
+  },
+  {
+    "slug": "pig-n-whistle-broadbeach-nye",
+    "name": "New Year's Eve at Pig 'N' Whistle Broadbeach",
+    "venue": "Pig 'N' Whistle Broadbeach, 3 Oracle Blvd",
+    "suburb": "Broadbeach",
+    "area": "Broadbeach & Mermaid Beach",
+    "categories": [
+      "party",
+      "dining",
+      "family"
+    ],
+    "price_from": null,
+    "price_text": "Free entry to the pub; table reservations available (no ticket price published)",
+    "time": "5:30pm – midnight; DJ from 9pm through the countdown",
+    "includes": [
+      "Live music early in the evening",
+      "DJ from 9pm into 2027",
+      "Pub favourites and drinks"
+    ],
+    "fireworks": "Early Broadbeach fireworks nearby, then the midnight countdown",
+    "age": "Check with venue",
+    "url": "https://pignwhistle.com.au/whats-on/broadbeach-new-years-eve-2026",
+    "featured": false,
+    "blurb": "A British-style pub night in Oracle Boulevard with live music, pub food and a DJ from 9pm through the midnight countdown."
+  },
+  {
+    "slug": "den-devine-broadbeach-nye",
+    "name": "Den Devine New Year's Eve 2026",
+    "venue": "Den Devine, Shop 12/15 Victoria Ave",
+    "suburb": "Broadbeach",
+    "area": "Broadbeach & Mermaid Beach",
+    "categories": [
+      "party"
+    ],
+    "price_from": 110,
+    "price_text": "Standard $110pp; VIP $175 with 4-hour beverage package (early bird $99 closed 30 Nov); add-on 3 drinks $20",
+    "time": "Doors 7pm – 11:45pm",
+    "includes": [
+      "Three live party bands: Indocile, Taylor Made, Bachelor's Handbag",
+      "2 hours of roaming canapés",
+      "3 drinks on arrival",
+      "Ice sculpture photo op and Fireball ice luge"
+    ],
+    "fireworks": "Short walk to Kurrawa for the midnight fireworks",
+    "age": "Check with venue",
+    "url": "https://events.humanitix.com/den-devine-new-year-s-eve-2026",
+    "featured": false,
+    "blurb": "Broadbeach's live-music bar throws a three-band party with roaming canapés, arrival drinks and an ice luge."
+  },
+  {
+    "slug": "river-house-degustation-nye",
+    "name": "New Year's Eve Four-Course Degustation at River House",
+    "venue": "River House, 2 Barney Street",
+    "suburb": "Southport",
+    "area": "Southport & Broadwater",
+    "categories": [
+      "dining",
+      "fine-dining",
+      "broadwater"
+    ],
+    "price_from": 129,
+    "price_text": "$129 per person",
+    "time": "5pm – 9pm",
+    "includes": [
+      "Four-course degustation",
+      "Riverside dining on the Nerang River"
+    ],
+    "fireworks": "Finishes in time to head out for the 9pm Broadwater fireworks",
+    "age": "Check with venue",
+    "url": "https://www.riverhouse4215.com.au/whats-on",
+    "featured": false,
+    "blurb": "An early four-course degustation by the Nerang River, finishing in time to head out for the countdown."
+  },
+  {
+    "slug": "river-house-caviar-cocktail-soiree-nye",
+    "name": "New Year's Eve Caviar & Cocktail Soirée at River House",
+    "venue": "River House deck, 2 Barney Street",
+    "suburb": "Southport",
+    "area": "Southport & Broadwater",
+    "categories": [
+      "party",
+      "dining",
+      "broadwater"
+    ],
+    "price_from": 249,
+    "price_text": "$249 per person",
+    "time": "From 8pm",
+    "includes": [
+      "Welcome cocktail",
+      "Oyster bar",
+      "Caviar and canapés",
+      "Glass of Champagne at midnight"
+    ],
+    "fireworks": "Midnight toast on the riverside deck",
+    "age": "Check with venue",
+    "url": "https://www.riverhouse4215.com.au/whats-on",
+    "featured": false,
+    "blurb": "A dressy riverside soirée with a welcome cocktail, oyster bar, caviar and canapés and Champagne at midnight."
+  },
+  {
+    "slug": "currumbin-rsl-nye",
+    "name": "New Year's Eve at Currumbin RSL",
+    "venue": "Currumbin RSL, 165 Duringan Street",
+    "suburb": "Currumbin",
+    "area": "Coolangatta & Kirra",
+    "categories": [
+      "party",
+      "dining",
+      "family"
+    ],
+    "price_from": 0,
+    "price_text": "Free entry, no tickets required; book a table if dining",
+    "time": "From 5:30pm; Ryan Munro on The Deck 5:30pm – 8:30pm, Off The Grid in The Lounge 8:30pm – 12:30am",
+    "includes": [
+      "Live music across The Deck and The Lounge",
+      "Food and drinks",
+      "Walk-in space across Lounge Bar, Deck and Sports Bar"
+    ],
+    "fireworks": "Midnight countdown",
+    "age": "All ages",
+    "url": "https://www.currumbinrsl.com.au/event/new-years-eve-at-currumbin-rsl/",
+    "featured": false,
+    "blurb": "A free-entry RSL night with two live acts, dining and a countdown to 2027 for friends and family."
+  },
+  {
+    "slug": "coolangatta-hotel-rekless-division-4-nye",
+    "name": "NYE '26: Rekless + Division 4 | Live & Loud",
+    "venue": "Coolangatta Hotel Public Bar, cnr Warner St & Marine Parade",
+    "suburb": "Coolangatta",
+    "area": "Coolangatta & Kirra",
+    "categories": [
+      "party"
+    ],
+    "price_from": 24,
+    "price_text": "Early bird $24 on Oztix (venue page quotes $25)",
+    "time": "Doors 5pm; Division 4 at 5pm, Rekless at 9:30pm through midnight",
+    "includes": [
+      "Two live bands: Division 4 and Rekless",
+      "Midnight countdown in the Public Bar"
+    ],
+    "fireworks": "Short walk to Coolangatta Beach for the fireworks",
+    "age": "18+",
+    "url": "https://www.thecoolyhotel.com.au/whats-on/new-years-eve-live-in-the-public-bar/",
+    "featured": false,
+    "blurb": "The Cooly's Public Bar turns into a loud live-rock party with Division 4 from 5pm and Rekless through midnight."
+  },
+  {
+    "slug": "no-scrubs-coolangatta-hotel-nye",
+    "name": "No Scrubs: NYE Party – Coolangatta",
+    "venue": "The Coolangatta Hotel, Marine Parade",
+    "suburb": "Coolangatta",
+    "area": "Coolangatta & Kirra",
+    "categories": [
+      "party"
+    ],
+    "price_from": null,
+    "price_text": "Tickets via Oztix (price not shown on listing)",
+    "time": "9pm – about 2am",
+    "includes": [
+      "No Scrubs 90s and 2000s party"
+    ],
+    "fireworks": "Short walk to Coolangatta Beach for the midnight fireworks",
+    "age": "Check with venue",
+    "url": "https://tixel.com/au/music-tickets/2026/12/31/no-scrubs-nye-party-coolangatta",
+    "featured": false,
+    "blurb": "The touring No Scrubs party brings its 90s and 2000s throwbacks to the Coolangatta Hotel for a late NYE."
+  },
+  {
+    "slug": "spaghetti-and-jazz-mamma-mia-nye",
+    "name": "Mamma Mia! What Are You Wearing?! NYE Party",
+    "venue": "Spaghetti & Jazz, 30 Commerce Drive",
+    "suburb": "Robina",
+    "area": "Robina & Varsity Lakes",
+    "categories": [
+      "party",
+      "dining"
+    ],
+    "price_from": 145,
+    "price_text": "$159pp; $145pp for tables of 10 (includes booking fee)",
+    "time": "From 8pm",
+    "includes": [
+      "Glass of bubbles on arrival",
+      "Flying tapas through the night",
+      "Live music and dancing with Joe Miguel",
+      "Prizes for outrageous outfits",
+      "Midnight celebration"
+    ],
+    "fireworks": "No view",
+    "age": "Check with venue",
+    "url": "https://www.stickytickets.com.au/50V4JA",
+    "featured": false,
+    "blurb": "A dress-to-distress Italian restaurant party in Robina with flying tapas, bubbles, live music and outfit prizes."
+  },
+  {
+    "slug": "southport-yacht-club-country-rock-legends-nye",
+    "name": "New Year's Eve – Country Rock Legends at SYC",
+    "venue": "Southport Yacht Club Waterfront Restaurant, 1 MacArthur Parade",
+    "suburb": "Main Beach",
+    "area": "Main Beach & The Spit",
+    "categories": [
+      "party",
+      "dining",
+      "broadwater"
+    ],
+    "price_from": 189,
+    "price_text": "$189 per person",
+    "time": "Doors 7pm – 12:30am",
+    "includes": [
+      "Buffet with seafood",
+      "3-hour beverage package from 7pm",
+      "Live country rock tribute band all night",
+      "Midnight countdown on the waterfront"
+    ],
+    "fireworks": "Midnight, waterfront",
+    "age": "Check with venue",
+    "url": "https://events.humanitix.com/nye-country-legends-waterfront-syc-26",
+    "featured": false,
+    "blurb": "A waterfront buffet and drinks night at Southport Yacht Club with a country rock tribute band playing Eagles to Garth Brooks."
+  },
+  {
+    "slug": "valentina-last-light-after-dark-nye",
+    "name": "NYE at Valentina: Last Light & After Dark",
+    "venue": "Valentina, Level 2, Peppers Soul, 8 The Esplanade",
+    "suburb": "Surfers Paradise",
+    "area": "Surfers Paradise",
+    "categories": [
+      "dining",
+      "party",
+      "beachfront",
+      "family"
+    ],
+    "price_from": 169,
+    "price_text": "Last Light from $169pp (kids $49, under 5s free); After Dark from $259pp",
+    "time": "Last Light 5pm – 8:30pm; After Dark 9pm – late",
+    "includes": [
+      "Last Light: family dining with the 8pm fireworks from the terrace",
+      "After Dark: DJs, canapés and premium drinks",
+      "Midnight fireworks over the Pacific"
+    ],
+    "fireworks": "8pm & midnight from the terrace",
+    "age": "All ages early; 18+ late",
+    "url": "https://www.valentinagoldcoast.com.au/",
+    "featured": false,
+    "blurb": "An oceanfront Italian terrace above the Esplanade with a family sitting for the 8pm fireworks and an adults' DJ party for midnight."
+  },
+  {
+    "slug": "nove-andaz-nye",
+    "name": "New Year's Eve at Nove",
+    "venue": "Nove Restaurant, Andaz Gold Coast, 16 Casino Dr",
+    "suburb": "Broadbeach",
+    "area": "Broadbeach & Mermaid Beach",
+    "categories": [
+      "dining",
+      "fine-dining",
+      "family"
+    ],
+    "price_from": 225,
+    "price_text": "Adults $225pp; children (5–12) $100pp",
+    "time": "Seatings 5:30pm – 6:30pm and 8pm – 9:30pm",
+    "includes": [
+      "Champagne on arrival",
+      "Shared menu with Pacific oysters, bluefin tuna, spanner crab toast with caviar and scallop crudo",
+      "Westholme Wagyu sirloin and Murray cod",
+      "Coffee pot de crème dessert"
+    ],
+    "fireworks": "9pm & midnight",
+    "age": "All ages",
+    "url": "https://www.insidegoldcoast.com.au/whatson/new-years-eve-at-nove",
+    "featured": false,
+    "blurb": "A Champagne-and-seafood shared feast at Andaz's Nove with Wagyu and Murray cod mains ahead of the fireworks."
+  },
+  {
+    "slug": "pipis-coolangatta-nye",
+    "name": "New Year's Eve at Pipi's",
+    "venue": "Pipi's Restaurant, 275 Boundary Street",
+    "suburb": "Coolangatta",
+    "area": "Coolangatta & Kirra",
+    "categories": [
+      "dining",
+      "beachfront",
+      "family"
+    ],
+    "price_from": null,
+    "price_text": "À la carte menu",
+    "time": "11:30am – 9pm (lunch or dinner)",
+    "includes": [
+      "À la carte seasonal menu",
+      "Locally sourced seafood",
+      "Ocean views"
+    ],
+    "fireworks": "Short walk to Coolangatta Beach for the early fireworks",
+    "age": "All ages",
+    "url": "https://pipisrestaurant.au/whats-on/",
+    "featured": false,
+    "blurb": "An ocean-view à la carte lunch or dinner in Coolangatta for seeing out 2026 by the sea."
+  },
+  {
+    "slug": "qt-bazaar-buffet-nye",
+    "name": "New Year's Eve Dinner at Bazaar, QT Gold Coast",
+    "venue": "Bazaar Marketplace, QT Gold Coast, 7 Staghorn Ave",
+    "suburb": "Surfers Paradise",
+    "area": "Surfers Paradise",
+    "categories": [
+      "dining",
+      "family"
+    ],
+    "price_from": 129,
+    "price_text": "First seating adults $129 (kids 11–14 $49; one child 5–10 free per paying adult); second seating adults $189",
+    "time": "First seating arrivals 5pm – 6pm until 7:30pm; second seating from 7:45pm",
+    "includes": [
+      "Seafood, slow-roasted favourites, international dishes and desserts",
+      "Second seating: Champagne on arrival and 2-hour beverage package",
+      "Second seating: complimentary entry to Stingray"
+    ],
+    "fireworks": "Short walk to the beach for 8pm & midnight",
+    "age": "All ages",
+    "url": "https://www.insidegoldcoast.com.au/whatson/new-years-eve-at-qt-gold-coast",
+    "featured": false,
+    "blurb": "QT's market-style buffet runs a family-friendly early seating and a later one with Champagne, drinks and entry to Stingray."
+  },
+  {
+    "slug": "terraces-sheraton-seafood-buffet-nye",
+    "name": "New Year's Eve Seafood Buffet at Terraces",
+    "venue": "Terraces Restaurant, Sheraton Grand Mirage Resort, 71 Seaworld Dr",
+    "suburb": "Main Beach",
+    "area": "Main Beach & The Spit",
+    "categories": [
+      "dining",
+      "family",
+      "beachfront"
+    ],
+    "price_from": 229,
+    "price_text": "First seating $229 adult / $105 child; second seating $299 adult / $149.50 child",
+    "time": "Two seatings, from 5pm until late",
+    "includes": [
+      "Seafood buffet with oysters, King prawns, snow crab, Balmain bugs, sushi and sashimi",
+      "Carvery, laksa cart and international dishes",
+      "Desserts",
+      "Inclusive beverage package",
+      "Live entertainment"
+    ],
+    "fireworks": "Check sightline",
+    "age": "All ages",
+    "url": "https://www.sevenrooms.com/experiences/terracesoolgs/new-years-eve-dinner-5376141616070656",
+    "featured": false,
+    "blurb": "A big seafood buffet with drinks package and live entertainment at the Sheraton Grand Mirage, in early or late seatings."
+  },
+  {
+    "slug": "pearls-bar-sheraton-nye",
+    "name": "New Year's Eve at Pearls Bar",
+    "venue": "Pearls Bar, Sheraton Grand Mirage Resort, 71 Seaworld Dr",
+    "suburb": "Main Beach",
+    "area": "Main Beach & The Spit",
+    "categories": [
+      "party"
+    ],
+    "price_from": null,
+    "price_text": "Pay as you go (no package price published)",
+    "time": "From 7pm",
+    "includes": [
+      "Signature cocktails",
+      "Bar bites"
+    ],
+    "fireworks": "Check sightline",
+    "age": "Check with venue",
+    "url": "https://www.marriott.com/en-us/hotels/oolgs-sheraton-grand-mirage-resort-gold-coast/experiences/holidays",
+    "featured": false,
+    "blurb": "A relaxed cocktails-and-bites countdown in the Sheraton Grand Mirage's lobby bar from 7pm."
+  },
+  {
+    "slug": "misono-jw-marriott-nye",
+    "name": "New Year's Eve at Misono",
+    "venue": "Misono, JW Marriott Gold Coast Resort & Spa, 158 Ferny Ave",
+    "suburb": "Surfers Paradise",
+    "area": "Surfers Paradise",
+    "categories": [
+      "dining"
+    ],
+    "price_from": null,
+    "price_text": "Price not published online; book via SevenRooms",
+    "time": "5pm – 8:30pm",
+    "includes": [
+      "Curated teppanyaki banquet",
+      "Two-hour beverage package",
+      "Live teppanyaki cooking"
+    ],
+    "fireworks": "Short walk to the beach for 8pm & midnight",
+    "age": "Check with venue",
+    "url": "https://www.sevenrooms.com/experiences/misono/misono-japanese-restaurant-presents-new-years-eve-4949218813296640",
+    "featured": false,
+    "blurb": "A teppanyaki banquet with a two-hour drinks package at JW Marriott's Japanese restaurant, early enough for the 8pm fireworks."
+  },
+  {
+    "slug": "akoya-langham-buffet-nye",
+    "name": "New Year's Eve Premium Buffet at Akoya",
+    "venue": "Akoya, The Langham Gold Coast, 38 Old Burleigh Rd",
+    "suburb": "Surfers Paradise",
+    "area": "Surfers Paradise",
+    "categories": [
+      "dining",
+      "family",
+      "beachfront"
+    ],
+    "price_from": null,
+    "price_text": "Price not published online; book via SevenRooms",
+    "time": "Check with venue",
+    "includes": [
+      "Premium buffet with Australian seafood",
+      "Seasonal and festive dishes",
+      "Pacific Ocean views"
+    ],
+    "fireworks": "Check sightline",
+    "age": "Check with venue",
+    "url": "https://www.langhamhotels.com/en/the-langham/gold-coast/christmas",
+    "featured": false,
+    "blurb": "The Langham's Akoya restaurant welcomes 2027 with a premium seafood buffet and Pacific Ocean views."
+  },
+  {
+    "slug": "topgolf-gold-coast-nye",
+    "name": "Topgolf New Year's Eve",
+    "venue": "Topgolf Gold Coast",
+    "suburb": "Oxenford",
+    "area": "Northern Gold Coast",
+    "categories": [
+      "party",
+      "family"
+    ],
+    "price_from": null,
+    "price_text": "Daytime and nighttime bay bundles (price not shown on listing)",
+    "time": "11:30am – 11pm",
+    "includes": [
+      "Bay ready on arrival",
+      "Unlimited game play",
+      "Food and beverage credit with bay package",
+      "Live music on the Rooftop Terrace",
+      "Hourly laser light shows on the outfield",
+      "Family entertainment and prize giveaways"
+    ],
+    "fireworks": "No view",
+    "age": "All ages",
+    "url": "https://topgolf.com.au/new-years-eve",
+    "featured": false,
+    "blurb": "Day bundles for families and night bundles for friends at Topgolf, with rooftop live music and hourly laser shows."
+  },
+  {
+    "slug": "queen-its-a-kinda-magic-star-theatre-nye",
+    "name": "Queen: It's a Kinda Magic – New Year's Eve",
+    "venue": "The Star Theatre, The Star Gold Coast, 1 Casino Drive",
+    "suburb": "Broadbeach",
+    "area": "Broadbeach & Mermaid Beach",
+    "categories": [
+      "party"
+    ],
+    "price_from": 59.9,
+    "price_text": "$59.90 – $79.90",
+    "time": "Doors from 7pm",
+    "includes": [
+      "Two-hour Queen tribute rock show",
+      "Optional open floor for dancing"
+    ],
+    "fireworks": "Midnight (The Star display)",
+    "age": "Check with venue",
+    "url": "https://www.star.com.au/goldcoast/whats-on/live-concerts/queen-its-kinda-magic",
+    "featured": false,
+    "blurb": "The touring Queen tribute show plays The Star Theatre on NYE with Bohemian Rhapsody, big screens and an open dance floor."
+  },
+  {
+    "slug": "brazos-ano-novo-broadbeach-tavern-nye",
+    "name": "Ano Novo Brazos 2027",
+    "venue": "The Broadbeach Tavern, Old Burleigh Road",
+    "suburb": "Broadbeach",
+    "area": "Broadbeach & Mermaid Beach",
+    "categories": [
+      "party"
+    ],
+    "price_from": 28.41,
+    "price_text": "$28.41 – $59.72 on Eventbrite",
+    "time": "9pm – 5am",
+    "includes": [
+      "Two bands and three DJs",
+      "Samba, sertanejo and Brazilian funk",
+      "Drink specials",
+      "Kitchen open until midnight",
+      "Balcony view of the Broadbeach fireworks"
+    ],
+    "fireworks": "Midnight, from the balcony",
+    "age": "18+",
+    "url": "https://www.eventbrite.com.au/e/ano-novo-brazos-2027-uma-virada-inesquecivel-tickets-2002486457901",
+    "featured": false,
+    "blurb": "A Brazilian New Year party at the Broadbeach Tavern with live bands, DJs and balcony views of the midnight fireworks, running until 5am."
+  },
+  {
+    "slug": "sopo-filthy-animals-nye",
+    "name": "New Year's Eve with The Filthy Animals at SOPO",
+    "venue": "SOPO, 36 Scarborough Street",
+    "suburb": "Southport",
+    "area": "Southport & Broadwater",
+    "categories": [
+      "party"
+    ],
+    "price_from": 69.32,
+    "price_text": "$69.32 on Eventbrite",
+    "time": "Doors 9pm; 9:30pm – 12:15am",
+    "includes": [
+      "The Filthy Animals live",
+      "Midnight countdown",
+      "Free parking"
+    ],
+    "fireworks": "No view",
+    "age": "18+",
+    "url": "https://www.eventbrite.com.au/e/filthy-animals-tickets-2001978173609",
+    "featured": false,
+    "blurb": "Southport's community club rings in 2027 with the Filthy Animals party band through the midnight countdown."
+  },
+  {
+    "slug": "cavill-hotel-grand-bollywood-party-nye",
+    "name": "NYE Grand Bollywood Party – Gold Coast",
+    "venue": "The Cavill Hotel, 46 Cavill Avenue",
+    "suburb": "Surfers Paradise",
+    "area": "Surfers Paradise",
+    "categories": [
+      "party"
+    ],
+    "price_from": 26.24,
+    "price_text": "$26.24 – $57.07 on Eventbrite",
+    "time": "9:30pm – 3am",
+    "includes": [
+      "DJ Ashu and surprise guests",
+      "Bollywood, Bhangra and desi beats",
+      "CO2 blasts, confetti and cold sparks",
+      "Drink specials",
+      "Midnight countdown"
+    ],
+    "fireworks": "Short walk to the beach for midnight",
+    "age": "Check with venue",
+    "url": "https://www.eventbrite.com.au/e/nye-grand-bollywood-party-gold-coast-tickets-2006022290672",
+    "featured": false,
+    "blurb": "AIEC Events takes over the Cavill Hotel for a late Bollywood and Bhangra countdown with DJ Ashu, confetti and cold sparks."
+  },
+  {
+    "slug": "hinterland-hotel-nerang-nye",
+    "name": "New Year's Eve at Hinterland Hotel",
+    "venue": "Hinterland Hotel sports bar, 53 Station Street",
+    "suburb": "Nerang",
+    "area": "Robina & Varsity Lakes",
+    "categories": [
+      "party"
+    ],
+    "price_from": null,
+    "price_text": "Optional four-hour beer and wine package (price not published)",
+    "time": "From 6pm",
+    "includes": [
+      "Live music",
+      "Best-dressed prize",
+      "Optional four-hour beer and wine package"
+    ],
+    "fireworks": "No view",
+    "age": "Check with venue",
+    "url": "https://www.weekendnotes.com/new-years-eve-2026-at-hinterland-hotel-nerang/",
+    "featured": false,
+    "blurb": "A local pub NYE in Nerang's sports bar with live music, a best-dressed prize and an optional drinks package."
   }
 ]
